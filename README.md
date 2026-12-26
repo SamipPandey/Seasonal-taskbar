@@ -42,10 +42,10 @@ Animations for the [Caelestia shell](https://github.com/caelestia-dots/shell) ba
    ```bash
    sudo pacman -S --needed git qt6-svg noto-fonts
    ```
-2. Download this project (replace `YOUR-USERNAME`):
+2. Download this project :
    ```bash
-   git clone https://github.com/YOUR-USERNAME/caelestia-seasonal.git
-   cd caelestia-seasonal
+   git clone https://github.com/SamipPandey/Seasonal-taskbar
+   cd Seasonal-taskbar
    ```
 3. Run the installer:
    ```bash
